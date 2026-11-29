@@ -1,21 +1,21 @@
 ---
-title: "七月雜記"
+title: "2026 七月回顧"
 date: 2026-08-26T11:33:00+08:00
-lastmod: 2026-08-26T12:00:00+08:00
+lastmod: 2026-11-29T14:38:00+08:00
 author: "黃宏勝"
 categories:
   - 生活
 tags:
-  - 雜記
+  - 回顧
   - 七月
-keywords:
-  - 生活
-  - 雜記
-  - 七月
+  - 口試
+  - Turnitin
+  - 優格
+  - Line
 summary: "對所有口試委員我心中只有感恩再感恩，感謝他們在 7/31 最後一天幫我口試。"
 description: "對所有口試委員我心中只有感恩再感恩，感謝他們在 7/31 最後一天幫我口試"
 featureimage: "https://media.secologies.com/july-2026-notes.webp"
-slug: "july-2026-notes"
+slug: "july-2026-review"
 ---
 ![七月雜記](https://media.secologies.com/july-2026-notes.webp)
 
