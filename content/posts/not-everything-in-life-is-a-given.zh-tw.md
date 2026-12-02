@@ -12,11 +12,11 @@ keywords:
  - 感恩
 summary: "現在的生活由過去許多的幸運所組成，所有事情並非理所當然，心中除了感激之外還是感激"
 description: 現在的生活由過去許多的幸運所組成，所有事情並非理所當然，心中除了感激之外還是感激
-featureimage: "https://media.secologies.com/%E6%88%91%E6%83%B3%E6%89%93%E7%B1%83%E7%90%83.webp"
+featureimage: "https://media.secologies.com/%E6%88%91%E6%83%B3%E6%89%93%E7%B1%83%E7%90%83-1.webp"
 slug: "not-everything-in-life-is-a-given"
 ---
 現在的生活由過去許多的幸運所組成
 
 所有事情並非理所當然，心中除了感激之外還是感激
 
-![我想打籃球](https://media.secologies.com/%E6%88%91%E6%83%B3%E6%89%93%E7%B1%83%E7%90%83.webp)
+![我想打籃球](https://media.secologies.com/%E6%88%91%E6%83%B3%E6%89%93%E7%B1%83%E7%90%83-1.webp)

@@ -8,7 +8,7 @@ tags: [時間, 生活, 管理, 能量]
 keywords: [時間, 生活, 管理, 能量]
 summary: "當生活失去了餘裕，我們就會被各種新奇的事物牽引著走，腦中不斷想著要塞滿行程，只想讓時間管理效益最大化"
 description: "當生活失去了餘裕，我們就會被各種新奇的事物牽引著走，腦中不斷想著要塞滿行程，只想讓時間管理效益最大化"
-featureimage: "https://media.secologies.com/%E4%BA%BA%E7%94%9F%E9%80%99%E9%BA%BC%E6%BC%AB%E9%95%B7%E5%8F%AF%E6%92%90%E4%B8%8D%E4%BD%8F.webp" 
+featureimage: "https://media.secologies.com/%E4%BA%BA%E7%94%9F%E9%80%99%E9%BA%BC%E6%BC%AB%E9%95%B7%E6%9C%83%E6%92%90%E4%B8%8D%E4%BD%8F%E7%9A%84%E5%96%94.webp" 
 slug: "do-you-have-the-spare-time"
 ---
 當生活失去了餘裕，我們就會被各種新奇的事物牽引著走
@@ -19,4 +19,4 @@ slug: "do-you-have-the-spare-time"
 
 是時候放過自己了
 
-![人生這麼漫長會撐不住的喔](https://media.secologies.com/%E4%BA%BA%E7%94%9F%E9%80%99%E9%BA%BC%E6%BC%AB%E9%95%B7%E5%8F%AF%E6%92%90%E4%B8%8D%E4%BD%8F.webp)
+![人生這麼漫長會撐不住的喔](https://media.secologies.com/%E4%BA%BA%E7%94%9F%E9%80%99%E9%BA%BC%E6%BC%AB%E9%95%B7%E6%9C%83%E6%92%90%E4%B8%8D%E4%BD%8F%E7%9A%84%E5%96%94.webp)
