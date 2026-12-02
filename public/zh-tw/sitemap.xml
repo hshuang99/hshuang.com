@@ -2,27 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://hshuang.com/bucket-list/</loc>
-    <lastmod>2026-12-01T19:05:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/</loc>
-    <lastmod>2026-12-01T19:05:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://hshuang.com/en/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-TW"
-                href="https://hshuang.com/"
-                />
-  </url><url>
-    <loc>https://hshuang.com/posts/2026-november-review/</loc>
-    <lastmod>2026-12-01T19:03:00+08:00</lastmod>
-  </url><url>
     <loc>https://hshuang.com/categories/</loc>
-    <lastmod>2026-12-01T19:03:00+08:00</lastmod>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -35,10 +16,10 @@
                 />
   </url><url>
     <loc>https://hshuang.com/tags/index/</loc>
-    <lastmod>2026-12-01T19:03:00+08:00</lastmod>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/</loc>
-    <lastmod>2026-12-01T19:03:00+08:00</lastmod>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -50,13 +31,53 @@
                 href="https://hshuang.com/tags/"
                 />
   </url><url>
+    <loc>https://hshuang.com/categories/%E7%94%9F%E6%B4%BB/</loc>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E6%89%B9%E8%A9%95/</loc>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E4%BA%8B%E5%AF%A6/</loc>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/posts/praise-by-name-criticize-by-category/</loc>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/posts/</loc>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/</loc>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://hshuang.com/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-TW"
+                href="https://hshuang.com/"
+                />
+  </url><url>
+    <loc>https://hshuang.com/tags/%E5%81%8F%E8%A6%8B/</loc>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E6%AC%BA%E9%A8%99/</loc>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E6%85%A2%E5%BF%83/</loc>
+    <lastmod>2026-12-02T18:35:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/bucket-list/</loc>
+    <lastmod>2026-12-01T19:05:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/posts/2026-november-review/</loc>
+    <lastmod>2026-12-01T19:03:00+08:00</lastmod>
+  </url><url>
     <loc>https://hshuang.com/tags/%E5%8D%81%E4%B8%80%E6%9C%88/</loc>
     <lastmod>2026-12-01T19:03:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E5%A5%B6%E6%B2%B9/</loc>
-    <lastmod>2026-12-01T19:03:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/categories/%E7%94%9F%E6%B4%BB/</loc>
     <lastmod>2026-12-01T19:03:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E5%9B%9E%E9%A1%A7/</loc>
@@ -66,9 +87,6 @@
     <lastmod>2026-12-01T19:03:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E8%BB%8A%E8%BC%AA%E9%A4%85/</loc>
-    <lastmod>2026-12-01T19:03:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/posts/</loc>
     <lastmod>2026-12-01T19:03:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E6%B4%97%E7%89%99/</loc>
@@ -1044,9 +1062,6 @@
     <lastmod>2026-09-20T11:39:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E6%B1%BA%E5%BF%83/</loc>
-    <lastmod>2026-09-20T11:39:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/tags/%E4%BA%8B%E5%AF%A6/</loc>
     <lastmod>2026-09-20T11:39:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E5%BE%8C%E6%82%94/</loc>
