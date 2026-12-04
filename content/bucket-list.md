@@ -18,6 +18,8 @@ author = "黃宏勝"
 | ❌ | 寫子彈筆記日誌，並且每個月寫一篇回顧文章  | 5/960 |
 | ✅ | 整理宿舍把用不到的東西丟掉  | 搬離宿舍時清空用不到的東西了，但出來租屋又多了一些東西  |
 | ✅ | 將社群媒體帳號刪掉  |  我已經將 Facebook, Instagram, Threads, Linkedin, X, Twitch 帳號都刪掉了，[戒除社群媒體](https://hshuang.com/posts/sayonara-zuckerberg/)讓自己邁向更理想的生活 |
+| ✅ | 將 E-mail 收件夾裡沒用的促銷或電子報通通退掉跟刪除 | 把目前經常用的服務信箱通通換到我的商業信箱裡，開始慢慢從 Google Gmail 退出，而其他沒在用的服務也退出訂閱了 |
+| ✅ | 把電腦跟手機裡沒用的 APP 刪掉 | Notion 作為資料庫跟看板確實不錯，但功能實在太複雜了，耗費太多時間，所以還是刪了。手機裡 Apple Podcast 跟 Spotify 都刪掉，走路就專心走路。|
 
 ## 🔬 工作
 | 狀態  | 目標 | 進度    |
@@ -29,8 +31,6 @@ author = "黃宏勝"
 | ❌ | Introduction to Cryptography: Principles and Applications |  |
 | ❌ | 自行投稿一篇密碼學論文 |  |
 | ✅ | 碩士學位 |  |
-| ✅ | 將 E-mail 收件夾裡沒用的促銷或電子報通通退掉跟刪除 | 把目前經常用的服務信箱通通換到我的商業信箱裡，開始慢慢從 Google Gmail 退出，而其他沒在用的服務也退出訂閱了 |
-| ✅ | 把電腦跟手機裡沒用的 APP 刪掉 | notion 作為資料庫跟看板確實不錯，但功能實在太複雜了，對我工作上來說是個阻礙，所以還是刪了 |
 | ✅ | 參加 IACR RWC 研討會 | [IACR RWC 2026 參與心得](https://secologies.com/posts/iacr-rwc-2026-experience/)  |
 | ✅ | 參加 IACR PQCrypto 研討會 | [PQCrypto 2025 參加心得](https://secologies.com/posts/pqcrypto-2025-conference-experience/) |
 
