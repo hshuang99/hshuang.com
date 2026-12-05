@@ -27,7 +27,7 @@ author = "黃宏勝"
 | ❌ | 博士學位 |  |
 | ❌ | 把 Obsidian 過去的文獻筆記通通整理好成永久筆記 |  |
 | ❌ | 12 期 Secologies 電子報 | |
-| ❌ | 12 期 Secologies Podcast 節目 |  |
+| ❌ | 12 集 Secologies Podcast 節目 |  |
 | ❌ | Introduction to Cryptography: Principles and Applications |  |
 | ❌ | 自行投稿一篇密碼學論文 |  |
 | ✅ | 碩士學位 |  |
