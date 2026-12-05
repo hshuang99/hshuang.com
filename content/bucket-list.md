@@ -31,8 +31,8 @@ author = "黃宏勝"
 | ❌ | Introduction to Cryptography: Principles and Applications |  |
 | ❌ | 自行投稿一篇密碼學論文 |  |
 | ✅ | 碩士學位 |  |
-| ✅ | 參加 IACR RWC 研討會 | [IACR RWC 2026 參與心得](https://secologies.com/posts/iacr-rwc-2026-experience/)  |
-| ✅ | 參加 IACR PQCrypto 研討會 | [PQCrypto 2025 參加心得](https://secologies.com/posts/pqcrypto-2025-conference-experience/) |
+| ✅ | 參加 IACR RWC 研討會 | [IACR RWC 2026 參與心得](https://secologies.com/blog/iacr-rwc-2026-experience/)  |
+| ✅ | 參加 IACR PQCrypto 研討會 | [PQCrypto 2025 參加心得](https://secologies.com/blog/pqcrypto-2025-conference-experience/) |
 
 ## 📝 學習
 | 狀態  | 目標 | 進度    |
