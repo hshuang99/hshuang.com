@@ -167,3 +167,18 @@ h2 {
 .post-content ol ul li {
 	list-style: circle;
 }
+
+/* Links inside {{< alert >}} boxes. Alert text is yellow (#fefe54) on DOS blue,
+   which is also the global link colour, so links were invisible. Use DOS light
+   cyan (#54fefe) with an underline; hover keeps the site's brown selection bar. */
+.alert a {
+	color: #54fefe;
+	text-decoration: underline;
+}
+
+.alert a:hover,
+.alert a:focus {
+	color: #fefe54;
+	background: #aa5500;
+	text-decoration: none;
+}

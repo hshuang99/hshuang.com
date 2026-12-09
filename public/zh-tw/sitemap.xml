@@ -2,8 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://hshuang.com/tags/calibre/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+  </url><url>
     <loc>https://hshuang.com/categories/</loc>
-    <lastmod>2026-12-08T14:58:00+08:00</lastmod>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -15,11 +18,26 @@
                 href="https://hshuang.com/categories/"
                 />
   </url><url>
+    <loc>https://hshuang.com/tags/epub/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+  </url><url>
     <loc>https://hshuang.com/tags/index/</loc>
-    <lastmod>2026-12-08T14:58:00+08:00</lastmod>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/kobo/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/posts/kobo-epub-file/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/kobo-book-downloader/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/linux/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/</loc>
-    <lastmod>2026-12-08T14:58:00+08:00</lastmod>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -30,6 +48,31 @@
                 hreflang="zh-TW"
                 href="https://hshuang.com/tags/"
                 />
+  </url><url>
+    <loc>https://hshuang.com/tags/%E6%88%90%E5%8A%9F%E5%B6%BA/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/posts/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/categories/%E7%A7%91%E6%8A%80/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://hshuang.com/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-TW"
+                href="https://hshuang.com/"
+                />
+  </url><url>
+    <loc>https://hshuang.com/tags/%E9%9B%BB%E5%AD%90%E6%9B%B8/</loc>
+    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/what-vegetable-are-you/</loc>
     <lastmod>2026-12-08T14:58:00+08:00</lastmod>
@@ -43,27 +86,11 @@
     <loc>https://hshuang.com/tags/%E5%BF%A0%E8%AA%A0/</loc>
     <lastmod>2026-12-08T14:58:00+08:00</lastmod>
   </url><url>
-    <loc>https://hshuang.com/posts/</loc>
-    <lastmod>2026-12-08T14:58:00+08:00</lastmod>
-  </url><url>
     <loc>https://hshuang.com/posts/what-vegetable-are-you-onion/</loc>
     <lastmod>2026-12-08T14:58:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E6%B4%8B%E8%94%A5/</loc>
     <lastmod>2026-12-08T14:58:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/</loc>
-    <lastmod>2026-12-08T14:58:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://hshuang.com/en/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-TW"
-                href="https://hshuang.com/"
-                />
   </url><url>
     <loc>https://hshuang.com/tags/%E7%88%9B%E9%BB%9E%E5%AD%90/</loc>
     <lastmod>2026-12-08T14:58:00+08:00</lastmod>
@@ -1392,9 +1419,6 @@
     <loc>https://hshuang.com/posts/hugo-simple-guestbook/</loc>
     <lastmod>2026-09-15T11:49:00+08:00</lastmod>
   </url><url>
-    <loc>https://hshuang.com/categories/%E7%A7%91%E6%8A%80/</loc>
-    <lastmod>2026-09-15T11:49:00+08:00</lastmod>
-  </url><url>
     <loc>https://hshuang.com/tags/%E7%95%99%E8%A8%80%E6%9D%BF/</loc>
     <lastmod>2026-09-15T11:49:00+08:00</lastmod>
   </url><url>
@@ -1640,9 +1664,6 @@
   </url><url>
     <loc>https://hshuang.com/posts/what-major-should-i-study/</loc>
     <lastmod>2025-12-13T18:45:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/tags/kobo/</loc>
-    <lastmod>2026-01-14T10:45:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/mobiscribe-origin/</loc>
     <lastmod>2026-01-14T10:45:00+08:00</lastmod>
