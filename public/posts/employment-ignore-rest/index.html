@@ -848,6 +848,7 @@
         reply: '回覆',
         adminReply: '版主回覆',
         cancel: '取消',
+        save: '儲存',
         replyTo: '回覆給',
         replyAuthor: '回覆版主',
         authorName: '版主',
@@ -1005,7 +1006,7 @@
             }
             var adminBtn = el('button', 'btn btn-mini', LABELS.adminReply);
             adminBtn.type = 'button';
-            adminBtn.addEventListener('click', function () { doReply(c.id); });
+            adminBtn.addEventListener('click', function () { openAdminReplyForm(c, li); });
             var delBtn = el('button', 'btn btn-mini btn-danger', LABELS.delete);
             delBtn.type = 'button';
             delBtn.addEventListener('click', function () { doDelete(c.id, li); });
@@ -1205,16 +1206,58 @@
             });
     }
 
-    function doReply(id) {
-        var text = window.prompt(LABELS.promptReply);
-        if (!text) return;
-        fetchT(API + '/api/comments/' + id, {
-            method: 'PATCH',
-            headers: authHeaders(),
-            body: JSON.stringify({ reply: text })
-        })
-            .then(function (r) { if (!r.ok) throw new Error('bad status'); return loadComments(); })
-            .catch(function () { window.alert(LABELS.sendError); });
+    
+    
+    function openAdminReplyForm(c, li) {
+        closeReplyForm();
+        var f = el('form', 'cmt-replyform');
+        var ta = el('textarea'); ta.rows = 6; ta.maxLength = 4000; ta.required = true;
+        ta.placeholder = LABELS.replyPlaceholder;
+        ta.value = c.admin_reply || '';
+        f.appendChild(el('div', 'cmt-replyform-title', LABELS.adminReply + ' @' + c.name));
+        f.appendChild(field('arp-txt-' + c.id, '', ta));
+
+        var send = el('button', 'btn btn-primary btn-small', LABELS.save);
+        send.type = 'submit';
+        var cancel = el('button', 'btn btn-small', LABELS.cancel);
+        cancel.type = 'button';
+        cancel.addEventListener('click', closeReplyForm);
+        var st = el('span', 'cmt-status');
+        st.setAttribute('role', 'status');
+        f.appendChild(send); f.appendChild(document.createTextNode(' ')); f.appendChild(cancel); f.appendChild(st);
+
+        
+        ta.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); if (f.reportValidity()) f.requestSubmit ? f.requestSubmit() : send.click(); }
+        });
+
+        f.addEventListener('submit', function (e) {
+            e.preventDefault();
+            if (!ta.value.trim()) return;
+            send.disabled = true;
+            st.className = 'cmt-status';
+            st.textContent = LABELS.sending;
+            fetchT(API + '/api/comments/' + c.id, {
+                method: 'PATCH',
+                headers: authHeaders(),
+                body: JSON.stringify({ reply: ta.value })
+            })
+                .then(function (r) { if (!r.ok) throw new Error('bad status'); closeReplyForm(); loadComments(); })
+                .catch(function () {
+                    send.disabled = false;
+                    st.className = 'cmt-status cmt-error';
+                    st.textContent = LABELS.sendError;
+                });
+        });
+
+        var kids = null;
+        for (var i = 0; i < li.children.length; i++) {
+            if (li.children[i].className === 'cmt-children') { kids = li.children[i]; break; }
+        }
+        li.insertBefore(f, kids);
+        openForm = f;
+        ta.focus();
+        ta.setSelectionRange(ta.value.length, ta.value.length);
     }
 
     function doApprove(id) {
