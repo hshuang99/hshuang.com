@@ -1,7 +1,7 @@
 ---
 title: "我想試著分清楚「思考」與「煩惱」"
 date: 2026-12-11T14:57:00+08:00
-lastmod: 2026-12-11T16:14:00+08:00
+lastmod: 2026-12-11T20:21:00+08:00
 author: "黃宏勝"
 categories:
   - 生活
@@ -35,12 +35,12 @@ slug: "reflecting-or-overthinking"
 
 我的人生裡從來沒有過簡單的選項給我，我煩惱的越多，內心就越不安。當然，乾脆別去煩惱那些在怎麼煩惱都無濟於事的事情似乎是最簡單的作法。
 
-然而我的正念熟練度還不夠，所以沒辦法完全關掉這種念頭，不過就像擔心明天可能出車禍[^1]、被推下月台[^2]、被綁架[^3]、飛機可能墜毀而徹夜未眠一樣，我早就在不知不覺當中不為那些「擔心也沒用的事」而將自己困在煩惱中了。只要可以成功典範轉移，也許我就永遠不再受這些混沌所困擾。
+然而我的正念熟練度還不夠，所以沒辦法完全關掉這種念頭，不過就像擔心地震、明天可能出車禍[^1]、被推下月台[^2]、被綁架[^3]、飛機可能墜毀而徹夜未眠一樣，我早就在不知不覺當中不為那些「擔心也沒用的事」而將自己困在煩惱中了。只要可以成功典範轉移，也許我就永遠不再受這些混沌所困擾。
 
 尤其煩惱只會白白浪費自己的時間，最後卻一無所獲，只是單純陷入「現在該怎麼辦呢…」的漩渦裡打轉；而持續思考的當下即使時間稍縱即逝，我最後依舊會有一些收穫。
 
 哪怕最後的結論是行不通，但至少想到了一些能做的嘗試或想法。我通常會想太多，我生命中一些值得紀錄的事情都是出現在做這些嘗試、憑直覺判斷的時候，即使我做的事情毫無經過深思；何況，當我們做那些事情時，不安的感覺也會稍微平靜下來。
 
-[^1]: Eddie Lv, "受傷與暴食," 2026/11/10, eddielv.com, [https://eddielv.com/musings/gluttony-after-hurt/](https://eddielv.com/musings/gluttony-after-hurt/).
-[^2]: Wiwi Kuan, "防衛生活," 2026 年 12 月 9 日, Wiwi.Blog, [https://wiwi.blog/blog/defensive-living](https://wiwi.blog/blog/defensive-living).
-[^3]: 達二, "我差點被綁架的經驗," 2026 年 11 月 30 日, 達二的基地, [https://da2base.com/inline-skate/](https://da2base.com/inline-skate/).
+[^1]: Eddie Lv. (2026, 11 月 10 日). 受傷與暴食. **eddielv.com**. [https://eddielv.com/musings/gluttony-after-hurt/](https://eddielv.com/musings/gluttony-after-hurt/)
+[^2]: Wiwi Kuan. (2026, 12 月 9 日). 防衛生活. **Wiwi.Blog**. [https://wiwi.blog/blog/defensive-living](https://wiwi.blog/blog/defensive-living)
+[^3]: 達二. (2026, 11 月 30 日). 我差點被綁架的經驗. **達二的基地**. [https://da2base.com/inline-skate/](https://da2base.com/inline-skate/)
