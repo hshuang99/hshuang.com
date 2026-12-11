@@ -2,11 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://hshuang.com/tags/calibre/</loc>
-    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
-  </url><url>
     <loc>https://hshuang.com/categories/</loc>
-    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -18,10 +15,72 @@
                 href="https://hshuang.com/categories/"
                 />
   </url><url>
-    <loc>https://hshuang.com/tags/epub/</loc>
+    <loc>https://hshuang.com/tags/index/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://hshuang.com/en/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-TW"
+                href="https://hshuang.com/tags/"
+                />
+  </url><url>
+    <loc>https://hshuang.com/tags/%E4%B8%8D%E5%AE%89/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E4%B8%8D%E7%A2%BA%E5%AE%9A%E6%80%A7/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E5%BF%83%E4%B9%8B%E6%89%80%E5%90%91/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E6%AD%A3%E5%BF%B5/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/categories/%E7%94%9F%E6%B4%BB/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/posts/reflecting-or-overthinking/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E5%85%B8%E7%AF%84%E8%BD%89%E7%A7%BB/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/posts/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E6%80%9D%E8%80%83/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="https://hshuang.com/en/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-TW"
+                href="https://hshuang.com/"
+                />
+  </url><url>
+    <loc>https://hshuang.com/tags/%E9%BA%BB%E7%85%A9/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/%E7%85%A9%E6%83%B1/</loc>
+    <lastmod>2026-12-11T16:14:00+08:00</lastmod>
+  </url><url>
+    <loc>https://hshuang.com/tags/calibre/</loc>
     <lastmod>2026-12-09T19:24:00+08:00</lastmod>
   </url><url>
-    <loc>https://hshuang.com/tags/index/</loc>
+    <loc>https://hshuang.com/tags/epub/</loc>
     <lastmod>2026-12-09T19:24:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/kobo/</loc>
@@ -36,40 +95,11 @@
     <loc>https://hshuang.com/tags/linux/</loc>
     <lastmod>2026-12-09T19:24:00+08:00</lastmod>
   </url><url>
-    <loc>https://hshuang.com/tags/</loc>
-    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://hshuang.com/en/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-TW"
-                href="https://hshuang.com/tags/"
-                />
-  </url><url>
     <loc>https://hshuang.com/tags/%E6%88%90%E5%8A%9F%E5%B6%BA/</loc>
-    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/posts/</loc>
     <lastmod>2026-12-09T19:24:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/categories/%E7%A7%91%E6%8A%80/</loc>
     <lastmod>2026-12-09T19:24:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/</loc>
-    <lastmod>2026-12-09T19:24:00+08:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="https://hshuang.com/en/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-TW"
-                href="https://hshuang.com/"
-                />
   </url><url>
     <loc>https://hshuang.com/tags/%E9%9B%BB%E5%AD%90%E6%9B%B8/</loc>
     <lastmod>2026-12-09T19:24:00+08:00</lastmod>
@@ -78,9 +108,6 @@
     <lastmod>2026-12-08T14:58:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E6%B0%B8%E4%B8%8D%E6%94%BE%E6%A3%84/</loc>
-    <lastmod>2026-12-08T14:58:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/categories/%E7%94%9F%E6%B4%BB/</loc>
     <lastmod>2026-12-08T14:58:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E5%BF%A0%E8%AA%A0/</loc>
@@ -1555,9 +1582,6 @@
     <lastmod>2026-02-20T17:25:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/posts/live-in-fully-mindfulness/</loc>
-    <lastmod>2026-02-07T10:38:00+08:00</lastmod>
-  </url><url>
-    <loc>https://hshuang.com/tags/%E6%AD%A3%E5%BF%B5/</loc>
     <lastmod>2026-02-07T10:38:00+08:00</lastmod>
   </url><url>
     <loc>https://hshuang.com/tags/%E5%AD%98%E5%9C%A8/</loc>
