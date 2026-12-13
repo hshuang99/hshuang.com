@@ -176,6 +176,8 @@ defaultContentLanguageInSubdir = false
     #   "https://hshuang.com"            (route hshuang.com/api/*   - recommended), or
     #   "https://comments.hshuang.com"   (custom domain)
     commentsapi = "https://hshuang.com"
+    #Cloudflare Turnstile
+    turnstilesitekey = "0x4AAAAAAGtTYg2Ge5wr_u1J"
 
     # Fallback image for og:image / twitter:image when a post has no
     # `featureimage` in its front matter. Use an absolute URL or a path

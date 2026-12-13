@@ -10,6 +10,7 @@
 {{ $isEn := eq .Site.Language.Lang "en" }}
 
 {{ partial "markdown-lib.html" . }}
+{{ partial "turnstile.html" . }}
 
 <div class="sitewide-comments" id="sitewide-comments" data-api="{{ $api }}">
     <ul class="cmt-list" id="sw-cmt-list">
@@ -57,6 +58,8 @@
         adminReply: 'Author reply',
         cancel: 'Cancel',
         save: 'Save',
+        verifyNeeded: 'Please complete the verification first.',
+        verifyError: 'Verification failed — please try again.',
         replyTo: 'Replying to',
         replyPlaceholder: 'Write your reply…',
         name: 'Name',
@@ -82,6 +85,8 @@
         adminReply: '版主回覆',
         cancel: '取消',
         save: '儲存',
+        verifyNeeded: '請先完成人機驗證。',
+        verifyError: '驗證失敗，請再試一次。',
         replyTo: '回覆給',
         replyPlaceholder: '寫下你的回覆…',
         name: '暱稱',
@@ -255,9 +260,11 @@
 
     // ---- inline reply form (same behaviour as comments.html) ----------------
     var openForm = null;
+    var openTs = null;
     function closeReplyForm() {
         if (openForm && openForm.parentNode) openForm.parentNode.removeChild(openForm);
         openForm = null;
+        if (openTs) { openTs.remove(); openTs = null; }
     }
 
     function postComment(payload) {
@@ -302,6 +309,13 @@
         f.appendChild(field('swrp-txt-' + c.id, '', ta));
         f.appendChild(hpWrap);
 
+        var tsH = null;
+        if (window.CmtTS && window.CmtTS.enabled && !isAdmin()) {
+            var tsBox = el('div', 'cmt-ts');
+            f.appendChild(tsBox);
+            tsH = openTs = window.CmtTS.mount(tsBox);
+        }
+
         var send = el('button', 'btn btn-primary btn-small', LABELS.submit);
         send.type = 'submit';
         var cancel = el('button', 'btn btn-small', LABELS.cancel);
@@ -313,13 +327,19 @@
 
         f.addEventListener('submit', function (e) {
             e.preventDefault();
+            if (tsH && !tsH.token()) {
+                st.className = 'cmt-status cmt-error';
+                st.textContent = LABELS.verifyNeeded;
+                return;
+            }
             send.disabled = true;
             st.className = 'cmt-status';
             st.textContent = LABELS.sending;
             // the reply goes to the page the original comment lives on
             var payload = {
                 slug: c.slug, parent_id: c.id,
-                name: nameIn.value, website: webIn.value, content: ta.value, hp: hp.value
+                name: nameIn.value, website: webIn.value, content: ta.value, hp: hp.value,
+                ts_token: tsH ? tsH.token() : ''
             };
             postComment(payload).then(function (d) {
                 saveProfile(payload.name, payload.website);
@@ -335,10 +355,12 @@
                 closeReplyForm();
                 loadAll(d && d.id);
             }).catch(function (err) {
+                if (tsH) tsH.reset();
                 send.disabled = false;
                 st.className = 'cmt-status cmt-error';
                 st.textContent = err.message === 'please wait a few seconds before commenting again'
-                    ? err.message : LABELS.sendError;
+                    ? err.message
+                    : err.message === 'verification failed' ? LABELS.verifyError : LABELS.sendError;
             });
         });
 

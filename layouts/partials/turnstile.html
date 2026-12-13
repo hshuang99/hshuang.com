@@ -1,0 +1,60 @@
+{{/*
+  Cloudflare Turnstile helper, shared by comments.html and sitewide-comments.html.
+  Set the PUBLIC site key once in config.toml (no key = Turnstile is simply off):
+
+      [params]
+        turnstilesitekey = "0x4AAAAAAA..."
+
+  The matching SECRET key goes into the Worker:  wrangler secret put TURNSTILE_SECRET
+*/}}
+<style>
+    .cmt-ts { margin: 8px 0; min-height: 65px; }
+</style>
+<script>
+(function () {
+    if (window.CmtTS) return;                       // already defined by the other partial
+    var KEY = "{{ .Site.Params.turnstilesitekey }}";
+    var loading = null;
+
+    function load() {
+        if (loading) return loading;
+        loading = new Promise(function (resolve, reject) {
+            window.__cmtTsReady = resolve;
+            var s = document.createElement('script');
+            s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=__cmtTsReady';
+            s.async = true; s.defer = true;
+            s.onerror = reject;
+            document.head.appendChild(s);
+        });
+        return loading;
+    }
+
+    // mount(container) -> { token(), reset(), remove() }
+    // Tokens are single-use: call reset() after every submit attempt.
+    function mount(box) {
+        var h = { _id: null, _tok: '' };
+        h.token = function () { return h._tok; };
+        h.reset = function () {
+            h._tok = '';
+            if (h._id !== null && window.turnstile) { try { window.turnstile.reset(h._id); } catch (e) {} }
+        };
+        h.remove = function () {
+            if (h._id !== null && window.turnstile) { try { window.turnstile.remove(h._id); } catch (e) {} }
+            h._id = null; h._tok = '';
+        };
+        load().then(function () {
+            if (!box.isConnected) return;           // form was closed before the script arrived
+            h._id = window.turnstile.render(box, {
+                sitekey: KEY,
+                theme: 'dark',
+                callback: function (t) { h._tok = t; },
+                'expired-callback': function () { h._tok = ''; },
+                'error-callback': function () { h._tok = ''; }
+            });
+        }).catch(function () {});
+        return h;
+    }
+
+    window.CmtTS = { enabled: !!KEY, mount: mount };
+})();
+</script>

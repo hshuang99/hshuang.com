@@ -19,6 +19,7 @@
 {{ $isEn := eq .Site.Language.Lang "en" }}
 
 {{ partial "markdown-lib.html" . }}
+{{ partial "turnstile.html" . }}
 
 <div class="comments-section" id="comments" data-api="{{ $api }}" data-slug="{{ $slug }}">
     <h3 class="comments-heading" id="comments-heading">
@@ -56,6 +57,8 @@
             <label for="cmt-hp-field">{{ if $isEn }}Leave this empty{{ else }}請留空{{ end }}</label>
             <input type="text" id="cmt-hp-field" name="hp" tabindex="-1" autocomplete="off">
         </div>
+        {{/* Cloudflare Turnstile widget (rendered by script; empty if no site key / admin mode) */}}
+        <div class="cmt-ts" id="cmt-ts"></div>
         <button type="submit" class="btn btn-primary" id="cmt-submit">
             {{ if $isEn }}Submit{{ else }}送出留言{{ end }}
         </button>
@@ -229,6 +232,8 @@
         adminReply: 'Author reply',
         cancel: 'Cancel',
         save: 'Save',
+        verifyNeeded: 'Please complete the verification first.',
+        verifyError: 'Verification failed — please try again.',
         replyTo: 'Replying to',
         replyAuthor: 'Reply to author',
         authorName: 'author',
@@ -258,6 +263,8 @@
         adminReply: '版主回覆',
         cancel: '取消',
         save: '儲存',
+        verifyNeeded: '請先完成人機驗證。',
+        verifyError: '驗證失敗，請再試一次。',
         replyTo: '回覆給',
         replyAuthor: '回覆版主',
         authorName: '版主',
@@ -451,9 +458,11 @@
 
     // ---- inline reply form ------------------------------------------------
     var openForm = null;
+    var openTs = null;
     function closeReplyForm() {
         if (openForm && openForm.parentNode) openForm.parentNode.removeChild(openForm);
         openForm = null;
+        if (openTs) { openTs.remove(); openTs = null; }
     }
 
     function postComment(payload) {
@@ -498,6 +507,13 @@
         f.appendChild(field('rp-txt-' + c.id, '', ta));
         f.appendChild(hpWrap);
 
+        var tsH = null;
+        if (window.CmtTS && window.CmtTS.enabled && !isAdmin()) {
+            var tsBox = el('div', 'cmt-ts');
+            f.appendChild(tsBox);
+            tsH = openTs = window.CmtTS.mount(tsBox);
+        }
+
         var send = el('button', 'btn btn-primary btn-small', {{ if $isEn }}'Submit'{{ else }}'送出回覆'{{ end }});
         send.type = 'submit';
         var cancel = el('button', 'btn btn-small', LABELS.cancel);
@@ -509,12 +525,18 @@
 
         f.addEventListener('submit', function (e) {
             e.preventDefault();
+            if (tsH && !tsH.token()) {
+                st.className = 'cmt-status cmt-error';
+                st.textContent = LABELS.verifyNeeded;
+                return;
+            }
             send.disabled = true;
             st.className = 'cmt-status';
             st.textContent = LABELS.sending;
             var payload = {
                 slug: SLUG, parent_id: c.id,
-                name: nameIn.value, website: webIn.value, content: ta.value, hp: hp.value
+                name: nameIn.value, website: webIn.value, content: ta.value, hp: hp.value,
+                ts_token: tsH ? tsH.token() : ''
             };
             postComment(payload).then(function (d) {
                 saveProfile(payload.name, payload.website);
@@ -530,10 +552,12 @@
                 closeReplyForm();
                 loadComments(d && d.id);
             }).catch(function (err) {
+                if (tsH) tsH.reset();
                 send.disabled = false;
                 st.className = 'cmt-status cmt-error';
                 st.textContent = err.message === 'please wait a few seconds before commenting again'
-                    ? err.message : LABELS.sendError;
+                    ? err.message
+                    : err.message === 'verification failed' ? LABELS.verifyError : LABELS.sendError;
             });
         });
 
@@ -689,9 +713,22 @@
             .catch(function () { window.alert(LABELS.sendError); });
     }
 
+    var tsMain = null;
+    var tsMainBox = document.getElementById('cmt-ts');
+    if (window.CmtTS && window.CmtTS.enabled && !isAdmin()) {
+        tsMain = window.CmtTS.mount(tsMainBox);
+    } else if (tsMainBox) {
+        tsMainBox.style.display = 'none';
+    }
+
     form.addEventListener('submit', function (e) {
         e.preventDefault();
         if (!API) return;
+        if (tsMain && !isAdmin() && !tsMain.token()) {
+            statusEl.className = 'cmt-status cmt-error';
+            statusEl.textContent = LABELS.verifyNeeded;
+            return;
+        }
         submitBtn.disabled = true;
         statusEl.className = 'cmt-status';
         statusEl.textContent = LABELS.sending;
@@ -701,7 +738,8 @@
             name: document.getElementById('cmt-name').value,
             website: document.getElementById('cmt-website').value,
             content: document.getElementById('cmt-content').value,
-            hp: document.getElementById('cmt-hp-field').value
+            hp: document.getElementById('cmt-hp-field').value,
+            ts_token: tsMain ? tsMain.token() : ''
         };
 
         fetchT(API + '/api/comments', {
@@ -731,9 +769,9 @@
                 statusEl.className = 'cmt-status cmt-error';
                 statusEl.textContent = err.message === 'please wait a few seconds before commenting again'
                     ? err.message
-                    : LABELS.sendError;
+                    : err.message === 'verification failed' ? LABELS.verifyError : LABELS.sendError;
             })
-            .finally(function () { submitBtn.disabled = false; });
+            .finally(function () { submitBtn.disabled = false; if (tsMain) tsMain.reset(); });
     });
 
     // Hidden admin-mode unlock: click the "發表留言" heading 5 times,

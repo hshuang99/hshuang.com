@@ -653,6 +653,59 @@
 </script>
 
 
+<style>
+    .cmt-ts { margin: 8px 0; min-height: 65px; }
+</style>
+<script>
+(function () {
+    if (window.CmtTS) return;                       
+    var KEY = "0x4AAAAAAGtTYg2Ge5wr_u1J";
+    var loading = null;
+
+    function load() {
+        if (loading) return loading;
+        loading = new Promise(function (resolve, reject) {
+            window.__cmtTsReady = resolve;
+            var s = document.createElement('script');
+            s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=__cmtTsReady';
+            s.async = true; s.defer = true;
+            s.onerror = reject;
+            document.head.appendChild(s);
+        });
+        return loading;
+    }
+
+    
+    
+    function mount(box) {
+        var h = { _id: null, _tok: '' };
+        h.token = function () { return h._tok; };
+        h.reset = function () {
+            h._tok = '';
+            if (h._id !== null && window.turnstile) { try { window.turnstile.reset(h._id); } catch (e) {} }
+        };
+        h.remove = function () {
+            if (h._id !== null && window.turnstile) { try { window.turnstile.remove(h._id); } catch (e) {} }
+            h._id = null; h._tok = '';
+        };
+        load().then(function () {
+            if (!box.isConnected) return;           
+            h._id = window.turnstile.render(box, {
+                sitekey: KEY,
+                theme: 'dark',
+                callback: function (t) { h._tok = t; },
+                'expired-callback': function () { h._tok = ''; },
+                'error-callback': function () { h._tok = ''; }
+            });
+        }).catch(function () {});
+        return h;
+    }
+
+    window.CmtTS = { enabled: !!KEY, mount: mount };
+})();
+</script>
+
+
 <div class="comments-section" id="comments" data-api="https://hshuang.com" data-slug="/posts/sincere-hear-stony-will/">
     <h3 class="comments-heading" id="comments-heading">
         發表留言
@@ -689,6 +742,8 @@
             <label for="cmt-hp-field">請留空</label>
             <input type="text" id="cmt-hp-field" name="hp" tabindex="-1" autocomplete="off">
         </div>
+        
+        <div class="cmt-ts" id="cmt-ts"></div>
         <button type="submit" class="btn btn-primary" id="cmt-submit">
             送出留言
         </button>
@@ -862,6 +917,8 @@
         adminReply: '版主回覆',
         cancel: '取消',
         save: '儲存',
+        verifyNeeded: '請先完成人機驗證。',
+        verifyError: '驗證失敗，請再試一次。',
         replyTo: '回覆給',
         replyAuthor: '回覆版主',
         authorName: '版主',
@@ -1055,9 +1112,11 @@
 
     
     var openForm = null;
+    var openTs = null;
     function closeReplyForm() {
         if (openForm && openForm.parentNode) openForm.parentNode.removeChild(openForm);
         openForm = null;
+        if (openTs) { openTs.remove(); openTs = null; }
     }
 
     function postComment(payload) {
@@ -1102,6 +1161,13 @@
         f.appendChild(field('rp-txt-' + c.id, '', ta));
         f.appendChild(hpWrap);
 
+        var tsH = null;
+        if (window.CmtTS && window.CmtTS.enabled && !isAdmin()) {
+            var tsBox = el('div', 'cmt-ts');
+            f.appendChild(tsBox);
+            tsH = openTs = window.CmtTS.mount(tsBox);
+        }
+
         var send = el('button', 'btn btn-primary btn-small', '送出回覆');
         send.type = 'submit';
         var cancel = el('button', 'btn btn-small', LABELS.cancel);
@@ -1113,12 +1179,18 @@
 
         f.addEventListener('submit', function (e) {
             e.preventDefault();
+            if (tsH && !tsH.token()) {
+                st.className = 'cmt-status cmt-error';
+                st.textContent = LABELS.verifyNeeded;
+                return;
+            }
             send.disabled = true;
             st.className = 'cmt-status';
             st.textContent = LABELS.sending;
             var payload = {
                 slug: SLUG, parent_id: c.id,
-                name: nameIn.value, website: webIn.value, content: ta.value, hp: hp.value
+                name: nameIn.value, website: webIn.value, content: ta.value, hp: hp.value,
+                ts_token: tsH ? tsH.token() : ''
             };
             postComment(payload).then(function (d) {
                 saveProfile(payload.name, payload.website);
@@ -1134,10 +1206,12 @@
                 closeReplyForm();
                 loadComments(d && d.id);
             }).catch(function (err) {
+                if (tsH) tsH.reset();
                 send.disabled = false;
                 st.className = 'cmt-status cmt-error';
                 st.textContent = err.message === 'please wait a few seconds before commenting again'
-                    ? err.message : LABELS.sendError;
+                    ? err.message
+                    : err.message === 'verification failed' ? LABELS.verifyError : LABELS.sendError;
             });
         });
 
@@ -1293,9 +1367,22 @@
             .catch(function () { window.alert(LABELS.sendError); });
     }
 
+    var tsMain = null;
+    var tsMainBox = document.getElementById('cmt-ts');
+    if (window.CmtTS && window.CmtTS.enabled && !isAdmin()) {
+        tsMain = window.CmtTS.mount(tsMainBox);
+    } else if (tsMainBox) {
+        tsMainBox.style.display = 'none';
+    }
+
     form.addEventListener('submit', function (e) {
         e.preventDefault();
         if (!API) return;
+        if (tsMain && !isAdmin() && !tsMain.token()) {
+            statusEl.className = 'cmt-status cmt-error';
+            statusEl.textContent = LABELS.verifyNeeded;
+            return;
+        }
         submitBtn.disabled = true;
         statusEl.className = 'cmt-status';
         statusEl.textContent = LABELS.sending;
@@ -1305,7 +1392,8 @@
             name: document.getElementById('cmt-name').value,
             website: document.getElementById('cmt-website').value,
             content: document.getElementById('cmt-content').value,
-            hp: document.getElementById('cmt-hp-field').value
+            hp: document.getElementById('cmt-hp-field').value,
+            ts_token: tsMain ? tsMain.token() : ''
         };
 
         fetchT(API + '/api/comments', {
@@ -1335,9 +1423,9 @@
                 statusEl.className = 'cmt-status cmt-error';
                 statusEl.textContent = err.message === 'please wait a few seconds before commenting again'
                     ? err.message
-                    : LABELS.sendError;
+                    : err.message === 'verification failed' ? LABELS.verifyError : LABELS.sendError;
             })
-            .finally(function () { submitBtn.disabled = false; });
+            .finally(function () { submitBtn.disabled = false; if (tsMain) tsMain.reset(); });
     });
 
     
