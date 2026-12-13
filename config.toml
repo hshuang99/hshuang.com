@@ -35,7 +35,7 @@ defaultContentLanguageInSubdir = false
             description = "黃宏勝的個人部落格，記錄思考、等待、齋戒、忍耐與傾聽。分享生活回顧、閱讀、音樂與日常觀察。"
             mainpagetitle = "HSHuang.com | 黃宏勝的部落格"
             mainpagesubtitle = "思考、等待、齋戒、忍耐、傾聽"
-            mainpagedesc = "藝術家要終於本心 讓人追隨，不應反過來追隨群眾—壞特？te"
+            mainpagedesc = "藝術家要忠於本心 讓人追隨，不應反過來追隨群眾—壞特？te"
             copyrightname = "黃宏勝"
             copyrighturl = ""
         [languages.zh-tw.params.copyright]
