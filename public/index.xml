@@ -5,7 +5,30 @@
 <link>https://hshuang.com/</link>
 <description>藝術家要忠於本心 讓人追隨，不應反過來追隨群眾—壞特？te</description><generator>Hugo -- gohugo.io</generator>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 15 Dec 2026 11:45:00 +0800</lastBuildDate><atom:link href="https://hshuang.com/index.xml" rel="self" type="application/rss+xml" />
+<lastBuildDate>Tue, 15 Dec 2026 21:11:00 +0800</lastBuildDate><atom:link href="https://hshuang.com/index.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>近況</title>
+<link>https://hshuang.com/now/</link>
+<pubDate>Tue, 15 Dec 2026 21:11:00 +0800</pubDate>
+<guid>https://hshuang.com/now/</guid>
+<description>&lt;h2 id=&#34;-最近的狀態&#34;&gt;🏡 最近的狀態&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;🪖 要入伍了…&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-最近網路上的狀態&#34;&gt;🌐 最近網路上的狀態&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;📩 Secologies 的電子信件服務轉移到 Zoho Mail Lite 付費版，通常網路上比價最便宜的就是 &lt;a href=&#34;https://purelymail.com/&#34;&gt;Purelymail&lt;/a&gt; 跟 &lt;a href=&#34;https://www.zoho.com/mail/zohomail-pricing.html&#34;&gt;Zoho&lt;/a&gt;，一個每年 10 鎂，另一個每年 12 鎂。而為了整合一些商業工具像是 CRM 之類的，我決定多付兩鎂。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-最近吃的喝的&#34;&gt;🍳 最近吃的/喝的&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;🥣 早餐多買了福樂自然零優酪180g-無加糖&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-最近讀的聽的&#34;&gt;📚 最近讀的/聽的&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;科爾森．懷特黑德. (2025/03/05). 鎳克爾男孩（普立茲小說獎作品）. 二十張出版. &lt;a href=&#34;https://www.books.com.tw/exep/assp.php/hshuang1999/products/0011015128?utm_source=hshuang1999&amp;amp;utm_medium=ap-books&amp;amp;utm_content=recommend&amp;amp;utm_campaign=ap-202612&#34;&gt;https://www.books.com.tw/exep/assp.php/hshuang1999/products/0011015128?utm_source=hshuang1999&amp;amp;utm_medium=ap-books&amp;amp;utm_content=recommend&amp;amp;utm_campaign=ap-202612&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+</item>
+
 <item>
 <title>雜談 #2</title>
 <link>https://hshuang.com/posts/small-thoughts-2/</link>
@@ -92,32 +115,6 @@
 <pubDate>Sun, 29 Nov 2026 14:58:00 +0800</pubDate>
 <guid>https://hshuang.com/posts/seltzer/</guid>
 <description>老了吃不動太多碳水化合物了</description>
-</item>
-
-<item>
-<title>近況</title>
-<link>https://hshuang.com/now/</link>
-<pubDate>Sat, 28 Nov 2026 22:30:00 +0800</pubDate>
-<guid>https://hshuang.com/now/</guid>
-<description>&lt;h2 id=&#34;-最近的狀態&#34;&gt;🏡 最近的狀態&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;🏠 持續探索住家附近的機能&lt;/li&gt;
-&lt;li&gt;🛏 睡眠：校正回歸正常作息中&lt;/li&gt;
-&lt;li&gt;🏃 運動：冬天跑步一直流鼻涕好煩，改用鼻子呼吸嘴巴吐氣又讓冷空氣佔據我的肺&lt;/li&gt;
-&lt;li&gt;🥬 飲食：盡量不選甜食&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;-最近網路上的狀態&#34;&gt;🌐 最近網路上的狀態&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;⚒️ 試了 &lt;a href=&#34;https://emdashcms.com/&#34;&gt;Cloudflare EmDash&lt;/a&gt; 來架設 &lt;a href=&#34;https://secologies.com/&#34;&gt;Secologies&lt;/a&gt;，結果免費仔根本跑不動那些 Workers，又轉回 Astro 靜態網站找個新模板了&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;-最近吃的喝的&#34;&gt;🍳 最近吃的/喝的&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;🥣 早餐多買了福樂自然零優酪180g-無加糖&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2 id=&#34;-最近讀的聽的&#34;&gt;📚 最近讀的/聽的&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;郁喆雋, &amp;ldquo;50堂經典哲學思維課：讓你的思想更有趣，找回自己想過的人生,&amp;rdquo; 2023/08/30, 遠流 , &lt;a href=&#34;https://www.books.com.tw/exep/assp.php/hshuang1999/products/0010965868?utm_source=hshuang1999&amp;amp;utm_medium=ap-books&amp;amp;utm_content=recommend&amp;amp;utm_campaign=ap-202611&#34;&gt;https://www.books.com.tw/exep/assp.php/hshuang1999/products/0010965868?utm_source=hshuang1999&amp;amp;utm_medium=ap-books&amp;amp;utm_content=recommend&amp;amp;utm_campaign=ap-202611&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
 </item>
 
 <item>
